@@ -1,0 +1,16 @@
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar Python cache
+__pycache__/
+*.py[cod]
+
+# Ignorar datos de Docker (¡MUY IMPORTANTE!)
+# No queremos subir la base de datos a GitHub
+odoo-web-data/
+odoo-db-data/
+.env
+
+# Ignorar logs
+*.log
